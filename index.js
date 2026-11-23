@@ -1,4 +1,4 @@
-//  appid={b52685dc7dcbc0fda2d3c41a8b38a891}
+
 const weatherDash=document.getElementById('weather-dash')
 let latitude
 let longitude
