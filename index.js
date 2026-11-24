@@ -17,7 +17,7 @@ weatherDash.innerHTML=
 <i class="fa-solid fa-location-dot"></i>
 <p class='location'>${data.name},${data.sys.country}</p>
 <div class='About-weather'>
-<img class='weather-png' src=${`http://openweathermap.org/img/w/${data.weather[0].icon}.png`}>
+<img class='weather-png' src=${`https://openweathermap.org/img/w/${data.weather[0].icon}.png`}>
 <div>
 <p class='weather-temp'>${Math.round(data.main.temp)}<sup>°</sup>C</p>
 <p class='weather-description'>${data.weather[0].description}</p>
@@ -77,7 +77,7 @@ const response = await fetch(
     return `
     <div class='weather-cards'>
       <p class='hourly-time'>${formattedTime}</p>
-      <img class='hourly-image' src=http://openweathermap.org/img/w/${elem.weather[0].icon}.png>
+      <img class='hourly-image' src=https://openweathermap.org/img/w/${elem.weather[0].icon}.png>
       <p class='hourly-temp'>${temp}°C</p>
     </div>        `
 
